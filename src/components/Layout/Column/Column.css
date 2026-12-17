@@ -1,0 +1,21 @@
+/* A dark line at the top of each column, like a divider in a folder */
+.column {
+  padding-top: 12px;
+  border-top: 2px solid var(--text);
+}
+
+.column h2 {
+  font-size: 16px;
+}
+
+/* the number of cards, next to the title */
+.count {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.empty {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--muted);
+}

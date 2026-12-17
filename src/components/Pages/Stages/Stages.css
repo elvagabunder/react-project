@@ -1,0 +1,15 @@
+/* 5 columns side by side. On a narrow screen, the page scrolls to the side. */
+.stages {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(220px, 1fr));
+  gap: 24px;
+  overflow-x: auto;
+}
+
+/* On a phone, the columns are stacked */
+@media (max-width: 600px) {
+  .stages {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

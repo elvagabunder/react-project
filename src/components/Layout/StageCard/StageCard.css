@@ -1,0 +1,83 @@
+.card {
+  margin-top: 12px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.card h3 {
+  font-size: 16px;
+}
+
+.card .muted {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* The badge shows the field: a small coloured square, then the name. */
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+}
+
+.badge-communication::before {
+  background: #c47a10;
+}
+
+.badge-audiovisual::before {
+  background: #a3245c;
+}
+
+.badge-web::before {
+  background: #0f766e;
+}
+
+/* ---------- Actions: status, details, delete ---------- */
+.card select {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.card select,
+.card-actions button {
+  min-height: 36px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  font-size: 14px;
+}
+
+.danger {
+  color: var(--error);
+}
+
+/* contact, link and notes, shown by the "Détails" button */
+.details {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  white-space: pre-line; /* keeps the line breaks of the notes */
+  overflow-wrap: anywhere; /* a long link stays inside the card */
+}
+
+.details a {
+  color: var(--accent);
+}

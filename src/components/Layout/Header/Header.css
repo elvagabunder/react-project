@@ -1,0 +1,53 @@
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 32px;
+  padding: 0 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+header > div {
+  padding: 12px 0;
+}
+
+header h1 {
+  font-size: 18px;
+}
+
+header .total {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav button {
+  min-height: 64px;
+  padding: 0;
+  color: var(--muted);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+}
+
+nav button:hover {
+  color: var(--text);
+  background: none;
+}
+
+/* the button of the page that is open */
+nav button.active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  nav button {
+    min-height: 44px;
+  }
+}
